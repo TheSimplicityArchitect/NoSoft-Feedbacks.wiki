@@ -1,4 +1,4 @@
-This is the [NoSoft Feedback Loop](https://github.com/TheSimplicityArchitect/NoSoft-Feedbacks/issues) created to any NoSofters who want to improve NoSoft because:
+This is the [NoSoft Feedback Loop](https://github.com/TheSimplicityArchitect/NoSoft-Feedbacks/issues) created to any NoSofter who wants to improve NoSoft because:
 >NoSoft, for You, by You
 
 ## **You experiment a trouble with NoSoft ?**
