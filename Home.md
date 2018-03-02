@@ -12,4 +12,4 @@ So let us know what is the feature you expect and especially how you want to use
 to allow us delighting you with the best-class user experience.
 
 Never forget that
-> NoSoft, for You, by You
+# > NoSoft, for You, by You
