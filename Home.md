@@ -1,6 +1,7 @@
 # Welcome to the NoSoft Feedback Loop !
 
-This has been created to any NoSofters who want to improve NoSoft.
+This has been created to any NoSofters who want to improve NoSoft because:
+>NoSoft, for You, by You
 
 ## **You experiment a trouble with NoSoft ?**
 We are sorry for that, and we hope this was not toe serious :-(
@@ -16,6 +17,3 @@ to allow us delighting you with the best-class user experience.
 "when my feature will be ready ?"
 "when will be the next release of NoSoft ?"
 You can answer these question here with the NoSoft Roadmap that we share with you.
-
-Never forget that
-**NoSoft, for You, by You**
