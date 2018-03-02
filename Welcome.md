@@ -2,7 +2,7 @@ This is the NoSoft Feedback Loop created to any NoSofters who want to improve No
 >NoSoft, for You, by You
 
 ## **You experiment a trouble with NoSoft ?**
-We are sorry for that, and we hope this was not toe serious :-(
+We are sorry for that, and we hope this was not too serious :-(
 Now if you report what and how it happened you gave us a chance to fix and regain your confidence.
 
 ## **You expect a special feature in NoSoft ?**
