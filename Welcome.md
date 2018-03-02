@@ -1,6 +1,4 @@
-**Welcome to the NoSoft Feedback Loop !**
-
-This has been created to any NoSofters who want to improve NoSoft because:
+This is the NoSoft Feedback Loop created to any NoSofters who want to improve NoSoft because:
 >NoSoft, for You, by You
 
 ## **You experiment a trouble with NoSoft ?**
