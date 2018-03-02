@@ -1,4 +1,4 @@
-# Welcome to the NoSoft-Feedbacks wiki!
+# Welcome to the NoSoft Feedback Loop !
 
 This has been created to any NoSofters who want to improve NoSoft.
 
@@ -10,6 +10,12 @@ Now if you report what and how it happened you gave us a chance to fix and regai
 ...and obviously, we have not implemented :-(
 So let us know what is the feature you expect and especially how you want to use it
 to allow us delighting you with the best-class user experience.
+
+## **You want to follow the evolution of NoSoft ?**
+"when my bug will be fixed ?"
+"when my feature will be ready ?"
+"when will be the next release of NoSoft ?"
+You can answer these question here with the NoSoft Roadmap that we share with you.
 
 Never forget that
 **NoSoft, for You, by You**
