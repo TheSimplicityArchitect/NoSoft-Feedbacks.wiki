@@ -1,5 +1,6 @@
 This is the NoSoft Feedback Loop created to any NoSofters who want to improve NoSoft because:
 >NoSoft, for You, by You
+[Let'sReport](https://github.com/TheSimplicityArchitect/NoSoft-Feedbacks/issues)`
 
 ## **You experiment a trouble with NoSoft ?**
 We are sorry for that, and we hope this was not too serious :-(
